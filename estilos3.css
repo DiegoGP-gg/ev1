@@ -1,0 +1,159 @@
+html, main, div, nav, p, a, ul, li, h1, h2, body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #6B7280;
+}
+
+header {
+  background-color: green;
+  overflow: hidden;
+  margin: auto;
+  padding: auto;
+}
+
+header img {
+  float: left;
+  width: 370px;
+}
+
+.nombreEmp{
+  float: left;
+  margin-left: 40px;
+  margin-top: 100px; 
+
+}
+
+nav {
+  float: right;
+  margin-top: 100px;
+  padding-right: 20px;
+}
+
+nav ul {
+  list-style: none;
+  font-size: 20px;
+}
+
+nav ul li {
+  display: inline;
+  margin-left: 20px;
+}
+
+nav ul li a{
+    color: yellow;
+    text-decoration: none;
+}
+
+nav a:hover{
+    background-color: #5B3A19;
+    border-radius: 15px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+    text-decoration: underline;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#caja7 img{
+  width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 15px;
+}
+
+.galeria{
+    background-color: #c4c4c4;
+    width: 30%;
+    margin: 5px; 
+    float: left;
+    font-size: 14px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px #000;
+    padding-bottom: 20px;
+}
+
+.foto{
+  width: 100%;
+  height: auto;
+}
+
+footer{
+  background-color: #8B5B29;
+  text-align: center;
+  text-decoration: underline;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  clear: both;
+}
+
+#martillo{
+  background-color: #c4c4c4;
+  width: 30%;
+  margin: 5px; 
+  float: right;
+  font-size: 14px;
+  border: 2px solid #000;
+  border-radius: 15px;
+  box-shadow: 2px 2px 5px #000;
+  padding-bottom: 20px;
+  margin-right: 30px;
+  
+}
+
+#impacto{
+  clear: left;
+}
+
+.chaoPunto{
+  list-style-type:none ;
+  font-style: italic;
+}
+
+@media screen and (max-width:685px){
+  .galeria{
+    width: 80%; 
+    float: none; 
+    margin-left: 40px;
+    display: block;
+    }
+
+    #martillo{
+    width: 80%; 
+    float: none; 
+    margin-left: 40px;
+    display: block;
+    margin-right: 50px;
+    }
+}
+
+@media screen and (max-width:540px){
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
